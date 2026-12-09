@@ -30,6 +30,7 @@ If you are new, start with the quick-start guide, then use the templates and pro
 | [`examples/bounded-work-current-b-example.md`](examples/bounded-work-current-b-example.md) | Shows how successful bounded work returns evidence to a larger Current B without automatically closing it |
 | [`examples/progressive-b-repo-v02-case-study.md`](examples/progressive-b-repo-v02-case-study.md) | A self-hosting case from this repo's public history: provisional direction, revert, narrower update, and coherence repair |
 | [`examples/continue-from-checkpoint-example.md`](examples/continue-from-checkpoint-example.md) | Shows how a new chat or agent can preserve accepted state, fresh-read mutable facts, and continue the exact next move |
+| [`examples/improve-with-stable-b-example.md`](examples/improve-with-stable-b-example.md) | Optional example of comparing improvements against a Full Baseline while keeping Current B stable |
 | [`prompts/progressive-b-discovery-prompt.md`](prompts/progressive-b-discovery-prompt.md) | Prompt pack for running the method with AI |
 | [`templates/checkpoint-template.md`](templates/checkpoint-template.md) | Template for preserving the current understanding |
 | [`templates/construction-trail-template.md`](templates/construction-trail-template.md) | Template for preserving lineage and build history |
@@ -108,7 +109,8 @@ Current structure:
 - first-loop readback example;
 - bounded-work / Current-B example;
 - self-hosting repository case study;
-- continue-from-checkpoint example.
+- continue-from-checkpoint example;
+- stable-B improvement example.
 
 Next development direction:
 
@@ -197,6 +199,16 @@ Key sentence:
 B is not fixed from day one.
 B develops through runtime.
 ```
+
+### Improve a version without changing B
+
+B does not need to change every loop. When the target is already clear, bounded work can improve the Current Version within the same Current B and its Fixed Boundaries. For an accepted scope, open new improvement work only when material evidence or explicit Human direction warrants it, within the existing authority.
+
+A new implementation candidate is not automatically a Proposed Next B. Record a material target change as Proposed Next B. Changes to a bounded work scope or its acceptance conditions require appropriate authorization; they do not automatically change B. Candidate adoption follows the decision and any Human Gate defined for the work.
+
+For improvement work, preserve the last selected and accepted whole-product version as the **Full Baseline**, including its accepted scope and evidence. Compare a proposed replacement against that baseline, not only against other candidates. Keep the baseline if no candidate demonstrates a justified improvement within the existing or authorized revised acceptance conditions. Advance the Full Baseline only after the resulting whole-product version is accepted under the applicable decision or Human Gate.
+
+See the optional [stable-B improvement example](examples/improve-with-stable-b-example.md).
 
 ---
 
